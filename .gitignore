@@ -1,0 +1,25 @@
+# Build directories
+/build/
+/out/
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/Makefile
+
+# Visual Studio
+/.vs/
+
+# CLion
+/.idea/
+
+# VS Code
+/.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
